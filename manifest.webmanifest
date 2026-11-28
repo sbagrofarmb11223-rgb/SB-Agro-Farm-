@@ -1,0 +1,17 @@
+{
+  "name": "SB Agro Farm",
+  "short_name": "SB Agro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f7f3",
+  "theme_color": "#176b3a",
+  "description": "বাংলা খামার ব্যবস্থাপনা অ্যাপ",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
